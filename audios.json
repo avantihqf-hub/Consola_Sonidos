@@ -5,7 +5,7 @@
       "files": [
         {
           "name": "Final Exp Estéreo",
-          "file": "audios/efectos/Final_Exp_Estéreo.wav",
+          "file": "audios/efectos/Final_Exp_Estéreo.ogg",
           "size": 51932546
         }
       ]
@@ -15,37 +15,37 @@
       "files": [
         {
           "name": "ArmarCajas",
-          "file": "audios/musica/ArmarCajas.wav",
+          "file": "audios/musica/ArmarCajas.ogg",
           "size": 3762742
         },
         {
           "name": "DespuesDelLaberinto",
-          "file": "audios/musica/DespuesDelLaberinto.wav",
+          "file": "audios/musica/DespuesDelLaberinto.ogg",
           "size": 12886296
         },
         {
           "name": "DVDCajas",
-          "file": "audios/musica/DVDCajas.wav",
+          "file": "audios/musica/DVDCajas.ogg",
           "size": 6834744
         },
         {
           "name": "Final Exp Estéreo",
-          "file": "audios/musica/Final_Exp_Estéreo.wav",
+          "file": "audios/musica/Final_Exp_Estéreo.ogg",
           "size": 51932546
         },
         {
           "name": "Inicio(e)",
-          "file": "audios/musica/Inicio(e).wav",
+          "file": "audios/musica/Inicio(e).ogg",
           "size": 2902572
         },
         {
           "name": "Juego",
-          "file": "audios/musica/Juego.wav",
+          "file": "audios/musica/Juego.ogg",
           "size": 4746818
         },
         {
           "name": "LlegadaLaAdultez",
-          "file": "audios/musica/LlegadaLaAdultez.wav",
+          "file": "audios/musica/LlegadaLaAdultez.ogg",
           "size": 12500994
         }
       ]
