@@ -1,52 +1,42 @@
 {
   "categories": [
     {
-      "name": "Efectos",
-      "files": [
-        {
-          "name": "Final Exp Estéreo",
-          "file": "audios/efectos/Final_Exp_Estéreo.ogg",
-          "size": 51932546
-        }
-      ]
-    },
-    {
       "name": "Musica",
       "files": [
         {
           "name": "ArmarCajas",
           "file": "audios/musica/ArmarCajas.ogg",
-          "size": 3762742
+          "size": 201397
         },
         {
           "name": "DespuesDelLaberinto",
           "file": "audios/musica/DespuesDelLaberinto.ogg",
-          "size": 12886296
+          "size": 690123
         },
         {
           "name": "DVDCajas",
           "file": "audios/musica/DVDCajas.ogg",
-          "size": 6834744
+          "size": 365119
         },
         {
           "name": "Final Exp Estéreo",
           "file": "audios/musica/Final_Exp_Estéreo.ogg",
-          "size": 51932546
+          "size": 2775036
         },
         {
           "name": "Inicio(e)",
           "file": "audios/musica/Inicio(e).ogg",
-          "size": 2902572
+          "size": 146618
         },
         {
           "name": "Juego",
           "file": "audios/musica/Juego.ogg",
-          "size": 4746818
+          "size": 245867
         },
         {
           "name": "LlegadaLaAdultez",
           "file": "audios/musica/LlegadaLaAdultez.ogg",
-          "size": 12500994
+          "size": 642293
         }
       ]
     }
